@@ -331,3 +331,7 @@ the job. Passenger trips have no code — the rider is present.
 - The offer watchdog runs in the rider's browser for fast hand-off; if the rider
   closes the app mid-search, the two-minute sweep picks it up instead.
 - Ratings are per trip and unweighted — no recency decay, no fraud checks.
+
+## Privacy policy
+
+Static page at public/privacy.html, served at /privacy.html (Play Store listing + in-app link). ercel.json excludes it from the SPA rewrite. Update the contact email there if it changes.
